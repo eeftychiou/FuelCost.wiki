@@ -9,6 +9,7 @@ Welcome to the Fuel Cost wiki! Here you will find information on how to use the 
 * Added custom criteria updates to analyse various potential policy options. eg exempting island MS from SAF 
 Criteria: (ADEP_COUNTRY=="Cyprus" | ADEP_COUNTRY=="Malta" | ADEP_COUNTRY=="Ireland")    Update field:SAF_COST Value: 0.0 
 ![image](https://user-images.githubusercontent.com/7472624/165754001-26e613f6-c26e-4b90-bdf5-ba15febc3ebb.png)
+
 or exclude from ETS flights from/to Cyprus and Greece
 Criteria:(ADEP_COUNTRY=="Cyprus" & ADES_COUNTRY=="Greece") | (ADEP_COUNTRY=="Greece" & ADES_COUNTRY=="Cyprus")    Update field:ETS_COST Value: 0.0 
 
