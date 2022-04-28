@@ -1,6 +1,6 @@
 Welcome to the Fuel Cost wiki! Here you will find information on how to use the tool and details on the calculations.
 
-###New version online. 
+### New version online. 
 * Return flights are now included in the cost estimation per grouping. That is the cost impact of a flight from LGAV to EDDF and back, EDDF to LGAV will be included in the cost basis of Greece and Germany. 
 * Added Member State to Member State grouping option. Can be used to analyse the traffic between states. 
 * Applicability of each legislative proposal is now done automatically through the country settings. Can be seen but not edited in the relevant tap
