@@ -4,7 +4,8 @@ Welcome to the Fuel Cost wiki! Here you will find information on how to use the 
 * Return flights are now included in the cost estimation per grouping. That is the cost impact of a flight from LGAV to EDDF and back, EDDF to LGAV will be included in the cost basis of Greece and Germany. 
 * Added Member State to Member State grouping option. Can be used to analyse the traffic between states. 
 * Applicability of each legislative proposal is now done automatically through the country settings. Can be seen but not edited in the relevant tap
-* Can add comma-delimited ad-hoc ICAO Country codes to the analysis for comparison purposes in the relevant fields, eg LT,LL,OL,OJ,GM,DT,HE (Jordan, Egypt, Morocco and Turkey) for comparison purposes and analyse potential carbon leakage and competitiveness. See below photo
+* Can add comma-delimited ad-hoc ICAO Country codes to the analysis for comparison purposes in the relevant fields, eg LT,LL,OL,OJ,GM,DT,HE (Jordan, Egypt, Morocco and Turkey) for comparison purposes and analyse potential carbon leakage and competitiveness. See below photos
+
 ![image](https://user-images.githubusercontent.com/7472624/168856334-e014dfcd-8251-4736-9e36-b65e44bf58fb.png)
 
 ![newplot (1)](https://user-images.githubusercontent.com/7472624/165753118-5eaf5ee8-6dcc-4020-93c4-a3250a78edf8.png)
